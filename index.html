@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mohmmad Alsopuh Portfolio</title>
+    <style>
+        /* Universal selector */
+        *{
+            margin:0;
+            padding:0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Element selector */
+        body{
+            background:#f0f2f5;
+        }
+
+        /* ID selector */
+        #header{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:25px;
+        }
+
+        /* Navigation */
+        nav{
+            background:#3498db;
+            text-align:center;
+            padding:12px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:10px;
+            padding:8px;
+            display:inline-block;
+            border:1px solid white;
+        }
+
+        nav a:hover{
+            background:#2c3e50;
+        }
+
+        /* Sections */
+        .section{
+            margin:20px auto;
+            padding:20px;
+            width:80%;
+            border:2px solid #ccc;
+            background:white;
+            border-radius: 10px;
+        }
+
+        /* Image Styling */
+        .profile {
+            width: 200px;
+            height: 200px;
+            border: 4px solid #3498db;
+            display: block;
+            margin: 20px auto;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        /* Flex layout for skills */
+        .skills{
+            display:flex;
+            flex-wrap:wrap;
+            gap:10px;
+            margin-top:15px;
+        }
+
+        .skill{
+            background:#ecf0f1;
+            border:2px solid #3498db;
+            padding:10px;
+            width:150px;
+            text-align:center;
+        }
+
+        .skill:hover{
+            background:#3498db;
+            color:white;
+        }
+
+        /* Grid layout for tools */
+        .tools{
+            display:grid;
+            grid-template-columns:1fr 1fr;
+            gap:10px;
+            margin-top:15px;
+        }
+
+        .tool{
+            background:#ecf0f1;
+            border:2px solid #2c3e50;
+            padding:15px;
+            text-align:center;
+        }
+
+        .tool:hover{
+            background:#2c3e50;
+            color:white;
+        }
+
+        /* Table */
+        table{
+            width:100%;
+            margin-top:20px;
+            border:2px solid black;
+            border-collapse: collapse;
+        }
+
+        th{
+            background:#3498db;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            border:1px solid black;
+            padding:10px;
+            text-align:center;
+        }
+
+        /* Form */
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border:1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        button{
+            background:#3498db;
+            color:white;
+            padding:10px 20px;
+            border:none;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#2c3e50;
+        }
+
+        /* Footer */
+        footer{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:15px;
+            margin-top:20px;
+        }
+    </style>
+</head>
+<body>
+
+<div id="header">
+    <h1>Mohmmad Ahmad Alsopuh</h1>
+    <p>Cybersecurity Student Portfolio</p>
+</div>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#skills">Skills</a>
+    <a href="#tools">Tools</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div id="home" class="section">
+    <h2>Personal Information</h2>
+
+    <img src="1.jpeg" class="profile" alt="Mohmmad Alsopuh Profile">
+
+    <ul>
+        <li>Major: Cybersecurity</li>
+        <li>Academic Level: 4th Year Student</li>
+        <li>Email: maalsobuh23@cit.just.edu.jo</li>
+    </ul>
+</div>
+
+<div id="skills" class="section">
+    <h2>Key Soft Skills</h2>
+    <div class="skills">
+        <div class="skill">Teamwork</div>
+        <div class="skill">Problem Solving</div>
+        <div class="skill">Communication</div>
+        <div class="skill">Analytical Thinking</div>
+        <div class="skill">Adaptability</div>
+    </div>
+</div>
+
+<div id="tools" class="section">
+    <h2>Technical Tools</h2>
+    <div class="tools">
+        <div class="tool">Python</div>
+        <div class="tool">Wireshark</div>
+        <div class="tool">TryHackMe</div>
+        <div class="tool">CyberDefenders</div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Learning Resources</h2>
+    <table>
+        <tr>
+            <th>Platform</th>
+            <th>Website</th>
+        </tr>
+        <tr>
+            <td>Python</td>
+            <td><a href="https://python.org" target="_blank">python.org</a></td>
+        </tr>
+        <tr>
+            <td>Wireshark</td>
+            <td><a href="https://wireshark.org" target="_blank">wireshark.org</a></td>
+        </tr>
+        <tr>
+            <td>TryHackMe</td>
+            <td><a href="https://tryhackme.com" target="_blank">tryhackme.com</a></td>
+        </tr>
+        <tr>
+            <td>CyberDefenders</td>
+            <td><a href="https://cyberdefenders.org" target="_blank">cyberdefenders.org</a></td>
+        </tr>
+    </table>
+</div>
+
+<div id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form>
+        <label>Name</label>
+        <input type="text">
+        <label>Email</label>
+        <input type="email">
+        <label>Country</label>
+        <select>
+            <option>Jordan</option>
+            <option>Saudi Arabia</option>
+            <option>UAE</option>
+        </select>
+        <label>Comments</label>
+        <textarea></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2026 Mohmmad Alsopuh | Cybersecurity Enthusiast</p>
+</footer>
+
+</body>
+</html>
